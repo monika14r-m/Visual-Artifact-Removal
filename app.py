@@ -93,9 +93,9 @@ def show_comparison(original, restored, file_name="restored.png"):
     )
 
 
-st.set_page_config(page_title="Visual Artifact Removal", page_icon="🖼️", layout="wide")
-st.title("Visual Artifact Removal")
-st.caption("Classical image cleanup, optional ONNX deep-learning models, and batch processing.")
+st.set_page_config(page_title="PixelRestore", page_icon="🖼️", layout="wide")
+st.title("PixelRestore")
+st.caption("Restore, repair, and enhance images with classical computer vision and optional ONNX models.")
 st.info(
     "AI models are not bundled. Upload a compatible ONNX export that you trust. "
     "Image tensors use RGB float32 in [0, 1]; inpainting models also need a one-channel mask."
