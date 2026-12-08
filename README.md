@@ -1,6 +1,6 @@
-# Visual Artifact Removal
+# PixelRestore
 
-A Python image-restoration toolkit with two processing paths: lightweight OpenCV filters and an optional ONNX deep-learning runtime. It includes a command-line interface, a Streamlit before/after workspace, mask-based repair, and ZIP batch export.
+PixelRestore is a Python image-restoration toolkit with two processing paths: lightweight OpenCV filters and an optional ONNX deep-learning runtime. It includes a command-line interface, a Streamlit before/after workspace, mask-based repair, and ZIP batch export.
 
 The project is designed for reversible, transparent processing. It does not promise to reconstruct information that was never captured or has been destroyed.
 
